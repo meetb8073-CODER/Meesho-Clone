@@ -1,0 +1,32 @@
+packages:
+  "zustand": "State management for Auth and Cart"
+  "recharts": "Charts for Seller and Admin dashboards"
+  "framer-motion": "Animations and page transitions"
+  "date-fns": "Date formatting for orders and reviews"
+  "clsx": "Utility for Tailwind class merging"
+  "tailwind-merge": "Utility for Tailwind class merging"
+  "@hookform/resolvers": "Form validation"
+  "react-hook-form": "Form state management"
+  "zod": "Schema validation for forms"
+
+images:
+  - path: "artifacts/meesho-clone/public/images/hero-banner.png"
+    description: "Vibrant e-commerce sale banner with a happy young woman holding shopping bags, bright pink and magenta background, 3D illustrative style"
+    aspect_ratio: "16:9"
+  - path: "artifacts/meesho-clone/public/images/category-ethnic.png"
+    description: "Beautiful Indian ethnic wear, saree and kurti illustration, vibrant colors"
+    aspect_ratio: "1:1"
+  - path: "artifacts/meesho-clone/public/images/category-western.png"
+    description: "Modern western casual wear, stylish dress illustration"
+    aspect_ratio: "1:1"
+  - path: "artifacts/meesho-clone/public/images/category-jewelry.png"
+    description: "Sparkling gold and diamond jewelry collection illustration"
+    aspect_ratio: "1:1"
+  - path: "artifacts/meesho-clone/public/images/category-home.png"
+    description: "Cozy home decor items, cushions and lamps illustration"
+    aspect_ratio: "1:1"
+
+notes:
+  - Using generated orval hooks from @workspace/api-client-react
+  - Auth token is stored in localStorage via Zustand persist and automatically used by the provided customFetch (assuming implementation handles this or it's cookie based, we will store it just in case).
+  - Wouter is used for routing.
